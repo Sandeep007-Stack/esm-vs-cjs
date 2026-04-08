@@ -4,6 +4,12 @@ Code examples for the article **"ESM vs CJS — Why Your import Still Breaks in 
 
 👉 Read the full article: [stackdevlife.com](https://www.stackdevlife.com/blog/esm-vs-cjs-import-breaks-fix-2026)
 
+
+---
+
+Made with frustration and too many `ERR_REQUIRE_ESM` errors.  
+If this helped, share the article — it took a while to map all five cases.
+
 ---
 
 ## What's inside
@@ -32,7 +38,7 @@ Each folder has a `broken/` and `fixed/` version. Run the broken one first — s
 
 ```bash
 # Clone the repo
-git clone https://www.stackdevlife.com/blog/esm-vs-cjs-import-breaks-fix-2026
+git clone https://github.com/Sandeep007-Stack/esm-vs-cjs.git
 cd esm-cjs-fix-2026
 
 # Install deps in a specific example
@@ -57,7 +63,3 @@ node index.js        # see it work
   (no type field)     → .js is CJS (default)
 ```
 
----
-
-Made with frustration and too many `ERR_REQUIRE_ESM` errors.  
-If this helped, share the article — it took a while to map all five cases.
