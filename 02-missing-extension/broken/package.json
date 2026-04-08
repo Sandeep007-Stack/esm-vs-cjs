@@ -1,0 +1,10 @@
+{
+  "name": "02-missing-extension-broken",
+  "version": "1.0.0",
+  "description": "Broken: ESM import without .js extension",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

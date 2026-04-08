@@ -1,0 +1,35 @@
+{
+  "name": "esm-cjs-fix-2026",
+  "version": "1.0.0",
+  "description": "Code examples for: ESM vs CJS — Why Your import Still Breaks in 2026",
+  "private": true,
+  "workspaces": [
+    "01-err-require-esm/broken",
+    "01-err-require-esm/fixed",
+    "02-missing-extension/broken",
+    "02-missing-extension/fixed",
+    "03-dirname/broken",
+    "03-dirname/fixed",
+    "04-named-exports/broken",
+    "04-named-exports/fixed",
+    "05-dual-pkg-hazard",
+    "06-full-esm-migration/before",
+    "06-full-esm-migration/after"
+  ],
+  "scripts": {
+    "demo:01:broken": "cd 01-err-require-esm/broken && npm install && node index.js",
+    "demo:01:fixed":  "cd 01-err-require-esm/fixed  && npm install && node index.js",
+    "demo:02:broken": "cd 02-missing-extension/broken && node index.js",
+    "demo:02:fixed":  "cd 02-missing-extension/fixed  && node index.js",
+    "demo:03:broken": "cd 03-dirname/broken && node index.js",
+    "demo:03:fixed":  "cd 03-dirname/fixed  && node index.js",
+    "demo:04:broken": "cd 04-named-exports/broken && npm install && node index.js",
+    "demo:04:fixed":  "cd 04-named-exports/fixed  && npm install && node index.js",
+    "demo:05":        "cd 05-dual-pkg-hazard && node index.js",
+    "demo:06:before": "cd 06-full-esm-migration/before && npm install && node index.js",
+    "demo:06:after":  "cd 06-full-esm-migration/after  && npm install && node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

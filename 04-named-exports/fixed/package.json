@@ -1,0 +1,13 @@
+{
+  "name": "04-named-exports-fixed",
+  "version": "1.0.0",
+  "description": "Fixed: correctly importing from a CJS package in ESM",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "05-dual-pkg-hazard",
+  "version": "1.0.0",
+  "description": "Demo: dual-package hazard — two instances of the same module, no error thrown",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

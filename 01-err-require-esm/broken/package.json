@@ -1,0 +1,12 @@
+{
+  "name": "01-err-require-esm-broken",
+  "version": "1.0.0",
+  "description": "Broken: CJS file trying to require() an ESM-only package",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}

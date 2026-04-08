@@ -1,0 +1,10 @@
+{
+  "name": "03-dirname-fixed",
+  "version": "1.0.0",
+  "description": "Fixed: ESM equivalent of __dirname using import.meta.url",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
