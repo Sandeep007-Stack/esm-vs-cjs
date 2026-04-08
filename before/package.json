@@ -1,0 +1,12 @@
+{
+  "name": "06-before-cjs-app",
+  "version": "1.0.0",
+  "description": "Before migration: a CJS Express app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
